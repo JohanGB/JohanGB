@@ -14,6 +14,7 @@ Físico (Universidad de los Andes) y analista de datos en Bogotá. Construyo her
 | Proyecto | Qué resuelve | Cifra principal | Pruebas en CI |
 |---|---|---|---:|
 | [NowMarket](https://github.com/JohanGB/NowMarket) | Precios mayoristas mensuales de alimentos (DANE): qué está barato y cuánto costará el próximo mes | Error típico de **9,7 %** a 1 mes con rango del 80 % (cobertura 80,6 %; ingenuo calibrado, auditado) | 71 (Windows: 68 + 3 omitidas) |
+| [Vektor FX](https://github.com/JohanGB/laboratorio-escenarios) | Dólar frente al peso (TRM; en ampliación a seis divisas más): qué rango de resultados es razonable y qué tan confiable es ese rango | Única hipótesis confirmada en una prueba prerregistrada de corrida única: **≈ 2 %** menos error a 1 día (CRPS/base 0,977); a plazos largos ningún modelo supera la regla simple, y se publica | 400+ |
 | [Factura Viva](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 93 |
 | [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **36 reglas** con norma, URL oficial y cita | 72 |
 | [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 195 |
