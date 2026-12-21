@@ -15,6 +15,7 @@ Físico (Universidad de los Andes) y analista de datos en Bogotá. Construyo her
 |---|---|---|---:|
 | [NowMarket](https://github.com/JohanGB/NowMarket) | Precios mayoristas mensuales de alimentos (DANE): qué está barato y cuánto costará el próximo mes | Error típico de **9,7 %** a 1 mes con rango del 80 % (cobertura 80,6 %; ingenuo calibrado, auditado) | 71 (Windows: 68 + 3 omitidas) |
 | [Billive](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real, costo de las cuentas y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 138 |
+| [LeaveBy](https://github.com/JohanGB/LeaveBy) (en desarrollo) | A qué hora salir para llegar a tiempo en TransMilenio; [histórico de validaciones 2020–2026](https://www.kaggle.com/datasets/johanegarciabautista/leaveby-validaciones-historico) publicado | **8.495 archivos** diarios agregados, 40 días con problemas confirmados en la fuente | 157 (locales) |
 | [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **36 reglas** con norma, URL oficial y cita | 72 |
 | [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 195 |
 | [Seguimiento de mirada](https://github.com/JohanGB/visual-follower) | Gaze tracking con webcam, 100 % local | Error de **532 → 87 px** con la cabeza girada 20° (simulación) | 85 |
