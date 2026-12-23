@@ -13,14 +13,14 @@ Físico (Universidad de los Andes) y analista de datos en Bogotá. Construyo her
 
 | Proyecto | Qué resuelve | Cifra principal | Pruebas en CI |
 |---|---|---|---:|
-| [NowMarket](https://github.com/JohanGB/NowMarket) | Precios mayoristas mensuales de alimentos (DANE): qué está barato y cuánto costará el próximo mes | Error típico de **9,7 %** a 1 mes con rango del 80 % (cobertura 80,6 %; ingenuo calibrado, auditado) | 71 (Windows: 68 + 3 omitidas) |
-| [Vektor FX](https://github.com/JohanGB/laboratorio-escenarios) | Dólar y otras seis divisas frente al peso: qué rango es razonable esperar y qué tan confiable es | CRPS/base **0,977** para el dólar a 1 día, en una prueba prerregistrada; en la segunda, mejora confirmada en 5 de 6 divisas. A plazos más largos no se confirmó | más de 400 |
-| [Billive](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real, costo de las cuentas y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 138 |
+| [NowMarket](https://github.com/JohanGB/NowMarket) | Precios mayoristas mensuales de alimentos (DANE): qué está barato y cuánto costará el próximo mes | Error típico de **9,7 %** a 1 mes con rango del 80 % (cobertura 80,6 %; ingenuo calibrado, auditado) | 74 (Windows: 71 + 3 omitidas) |
+| [Vektor FX](https://github.com/JohanGB/laboratorio-escenarios) | Dólar y otras seis divisas frente al peso: qué rango es razonable esperar y qué tan confiable es | CRPS/base **0,977** para el dólar a 1 día, en una prueba prerregistrada; en la segunda, mejora confirmada en 5 de 6 divisas. A plazos más largos no se confirmó | más de 500 |
+| [Billive](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real, costo de las cuentas y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 144 |
 | [LeaveBy](https://github.com/JohanGB/LeaveBy) | A qué hora salir para llegar a tiempo en TransMilenio; [histórico de validaciones 2020–2026](https://www.kaggle.com/datasets/johanegarciabautista/leaveby-validaciones-historico) publicado | **8.495 archivos** diarios agregados, 40 días con problemas confirmados en la fuente | 157 (locales) |
-| [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **55 reglas** con vigencia y fuente; 63 de sus 67 versiones, verificadas en el texto oficial | 198 |
-| [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 195 |
+| [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **55 reglas** con vigencia y fuente; 63 de sus 67 versiones, verificadas en el texto oficial | 203 |
+| [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 214 |
 | [Seguimiento de mirada](https://github.com/JohanGB/visual-follower) | Gaze tracking con webcam, 100 % local | Error de **532 → 87 px** con la cabeza girada 20° (simulación) | 85 |
-| [Quietwatch](https://github.com/JohanGB/quietwatch) | Profiler pasivo de solo lectura: consumo por aplicación y fugas de memoria | **0 ms** de CPU en 5 min de modo Gaming (VM Linux) | 117 |
+| [Quietwatch](https://github.com/JohanGB/quietwatch) | Profiler pasivo de solo lectura: consumo por aplicación y fugas de memoria | **0 ms** de CPU en 5 min de modo Gaming (VM Linux) | 117 (Windows: 119) |
 
 Cada proyecto tiene README en español e inglés, sus limitaciones publicadas y la página de detalle en el [portafolio](https://johangb.github.io/#proyectos).
 
