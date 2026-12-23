@@ -18,7 +18,7 @@ Físico (Universidad de los Andes) y analista de datos en Bogotá. Construyo her
 | [Billive](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real, costo de las cuentas y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 144 |
 | [LeaveBy](https://github.com/JohanGB/LeaveBy) | A qué hora salir para llegar a tiempo en TransMilenio; [histórico de validaciones 2020–2026](https://www.kaggle.com/datasets/johanegarciabautista/leaveby-validaciones-historico) publicado | **8.495 archivos** diarios agregados, 40 días con problemas confirmados en la fuente | 164 (locales) |
 | [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **55 reglas** con vigencia y fuente; 63 de sus 67 versiones, verificadas en el texto oficial | 203 |
-| [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 214 |
+| [MyCents](https://github.com/JohanGB/App_HomeFinance) | Finanzas personales local-first (Windows y Android) con respaldo seguro en Google Drive | Vista mensual en **11 ms** sobre un millón de gastos | 236 |
 | [Seguimiento de mirada](https://github.com/JohanGB/visual-follower) | Gaze tracking con webcam, 100 % local | Error de **532 → 87 px** con la cabeza girada 20° (simulación) | 85 |
 | [Quietwatch](https://github.com/JohanGB/quietwatch) | Profiler pasivo de solo lectura: consumo por aplicación y fugas de memoria | **0 ms** de CPU en 5 min de modo Gaming (VM Linux) | 117 (Windows: 119) |
 
