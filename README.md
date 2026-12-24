@@ -16,7 +16,7 @@ Cada portada lleva a la historia del proyecto, algo para probar y sus resultados
 <p>
 <a href="https://johangb.github.io/proyectos/mercado-al-dia.html"><img src="https://johangb.github.io/assets/historias/mercado-al-dia-es-mini.jpg" width="32%" alt="NowMarket"></a>
 <a href="https://johangb.github.io/proyectos/vektor-fx.html"><img src="https://johangb.github.io/assets/historias/vektor-fx-es-mini.jpg" width="32%" alt="Vektor FX"></a>
-<a href="https://johangb.github.io/proyectos/futbol.html"><img src="https://johangb.github.io/assets/historias/futbol-es-mini.jpg" width="32%" alt="Probabilidades de fútbol"></a>
+<a href="https://johangb.github.io/proyectos/bet.html"><img src="https://johangb.github.io/assets/historias/bet-es-mini.jpg" width="32%" alt="Bet"></a>
 <a href="https://johangb.github.io/proyectos/billive.html"><img src="https://johangb.github.io/assets/historias/billive-es-mini.jpg" width="32%" alt="Billive"></a>
 <a href="https://johangb.github.io/proyectos/leaveby.html"><img src="https://johangb.github.io/assets/historias/leaveby-es-mini.jpg" width="32%" alt="LeaveBy"></a>
 <a href="https://johangb.github.io/proyectos/nomina-clara.html"><img src="https://johangb.github.io/assets/historias/nomina-clara-es-mini.jpg" width="32%" alt="Nómina Clara"></a>
@@ -29,7 +29,7 @@ Cada portada lleva a la historia del proyecto, algo para probar y sus resultados
 |---|---|---|---:|
 | [NowMarket](https://github.com/JohanGB/NowMarket) | Precios mayoristas mensuales de alimentos (DANE): qué está barato y cuánto costará el próximo mes | Error típico de **9,7 %** a 1 mes con rango del 80 % (cobertura 80,6 %; ingenuo calibrado, auditado) | 74 (Windows: 71 + 3 omitidas) |
 | [Vektor FX](https://github.com/JohanGB/laboratorio-escenarios) | Dólar y otras seis divisas frente al peso: qué rango es razonable esperar y qué tan confiable es | CRPS/base **0,977** para el dólar a 1 día, en una prueba prerregistrada; en la segunda, mejora confirmada en 5 de 6 divisas. A plazos más largos no se confirmó | más de 500 |
-| [Probabilidades de fútbol](https://github.com/JohanGB/futbol) | Qué tan probable es cada resultado en cinco ligas de Europa; [pronósticos publicados antes del partido](https://johangb.github.io/demo/futbol.html) | **8,5 %** menos error que las frecuencias de cada liga al decir quién gana, en una prueba prerregistrada de 3.504 partidos | 153 |
+| [Bet](https://github.com/JohanGB/futbol) | Qué tan probable es cada resultado en cinco ligas de Europa; [pronósticos publicados antes del partido](https://johangb.github.io/demo/bet.html) | **8,5 %** menos error que las frecuencias de cada liga al decir quién gana, en una prueba prerregistrada de 3.504 partidos | 153 |
 | [Billive](https://github.com/JohanGB/billive) | Facturas DIAN + extractos bancarios: gasto real, costo de las cuentas y deducción del 1 % en renta | **9 chequeos** por factura, trazabilidad SHA-256 | 168 (5 se omiten en CI) |
 | [LeaveBy](https://github.com/JohanGB/LeaveBy) | A qué hora salir para llegar a tiempo en TransMilenio; [histórico de validaciones 2020–2026](https://www.kaggle.com/datasets/johanegarciabautista/leaveby-validaciones-historico) publicado | **8.495 archivos** diarios agregados, 40 días con problemas confirmados en la fuente | 164 (locales) |
 | [Nómina Clara](https://github.com/JohanGB/nomina-clara) | Recargos, horas extra y liquidación según la Ley 2466 | **55 reglas** con vigencia y fuente; 63 de sus 67 versiones, verificadas en el texto oficial | 203 |
